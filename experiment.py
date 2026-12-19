@@ -41,8 +41,15 @@ def snapshots(root,gov):
     if not gov:
         files=[fetch(n,'https://cdn.kernel.org/pub/linux/kernel/v6.x/'+n,h)
                for n,h in hashes['linux'].items()]
-        call('tar','--no-same-owner','-xf',files[0],'-C',root)
+        call('tar','--no-same-owner','--no-same-permissions','-xf',files[0],'-C',root)
         (root/'linux-6.12').rename(root/'s0')
+        # Match tarfile's data filter, including redundant dot components.
+        for link in (root/'s0').rglob('*'):
+            if link.is_symlink():
+                target=os.readlink(link)
+                if target!=os.path.normpath(target):
+                    link.unlink()
+                    link.symlink_to(os.path.normpath(target))
     for i,t in enumerate(DATES):
         dest=root/f's{i}'
         if gov:
@@ -62,6 +69,11 @@ def snapshots(root,gov):
         for n,val in current.items():
             mtime=(root/f's{i-1}'/n).lstat().st_mtime if i and trees[-1].get(n)==val else t-60
             os.utime(dest/n,(mtime,mtime),follow_symlinks=False)
+        import csv
+        with Path('expected.csv').open() as f:
+            expected=next(r for r in csv.DictReader(f) if r['workload']==('gov' if gov else 'linux') and int(r['date'])==i)
+        if fingerprint(current)!=expected['sha256']:
+            raise ValueError(('input inventory mismatch',i,fingerprint(current),expected))
         trees.append(current)
         print(i,len(current),fingerprint(current))
     if len(set(map(fingerprint,trees)))!=4:
@@ -120,3 +132,4 @@ if __name__=='__main__':
         trees=snapshots(root,gov)
         for policy in PLANS if gov else [task]:
             measure(root,trees,policy,gov)
+
