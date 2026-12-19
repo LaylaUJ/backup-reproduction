@@ -1,0 +1,217 @@
+{
+  "workload": "tz",
+  "engine": "restic 0.18.0 compiled with go1.24.4 on linux/amd64",
+  "os": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.41",
+  "inputs": [
+    "a19c8d877d83184150ef57ba13126c3db926f05410650ed78087678ac50180bf",
+    "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+    "e310555c9c45cb301da10efcd9ebd928ca5886c2c85af51a546b0d828197ce6f",
+    "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d"
+  ],
+  "catalogs": {
+    "H": {
+      "0": {
+        "id": "110d3e66ce2aa714d9aca1d09cf716307f1167f70aab70b8683424d37a3cdf62",
+        "time": "2026-10-01T00:00:00Z",
+        "tree": "e8cdce5cc22be18a240ff1910d0b60f8bd7e7f44c06d1da9b547514945e88c37"
+      },
+      "1": {
+        "id": "1eefa9fd3c57a1594649796900d5ecc6061e9160ead5086500836d0f50609068",
+        "time": "2026-10-02T00:00:00Z",
+        "tree": "505e1675bac3a7bc48c9ead8c2fb863a7400ef6e51ba00598021406fc57a9a60"
+      },
+      "2": {
+        "id": "87688ab26e437befd62e361160f222e7d4425991cdc5a3e49bb2b98bd6caffa0",
+        "time": "2026-10-03T00:00:00Z",
+        "tree": "c68b941dce59214d7d39852ad786960dd88954730d5cdaed3846fba3c2dc9a87"
+      },
+      "3": {
+        "id": "413c00a73187830f91e0aea0e3af65d88918470e257ec98b283ae97a1f355be7",
+        "time": "2026-10-04T00:00:00Z",
+        "tree": "2c832800bd2c9558dacfa82aa0c9c2ab5f7bd9196d84972b260594063948afb5"
+      }
+    },
+    "T": {
+      "1": {
+        "id": "1eefa9fd3c57a1594649796900d5ecc6061e9160ead5086500836d0f50609068",
+        "time": "2026-10-02T00:00:00Z",
+        "tree": "505e1675bac3a7bc48c9ead8c2fb863a7400ef6e51ba00598021406fc57a9a60"
+      },
+      "2": {
+        "id": "87688ab26e437befd62e361160f222e7d4425991cdc5a3e49bb2b98bd6caffa0",
+        "time": "2026-10-03T00:00:00Z",
+        "tree": "c68b941dce59214d7d39852ad786960dd88954730d5cdaed3846fba3c2dc9a87"
+      },
+      "3": {
+        "id": "413c00a73187830f91e0aea0e3af65d88918470e257ec98b283ae97a1f355be7",
+        "time": "2026-10-04T00:00:00Z",
+        "tree": "2c832800bd2c9558dacfa82aa0c9c2ab5f7bd9196d84972b260594063948afb5"
+      }
+    },
+    "R": {
+      "1": {
+        "id": "1eefa9fd3c57a1594649796900d5ecc6061e9160ead5086500836d0f50609068",
+        "time": "2026-10-02T00:00:00Z",
+        "tree": "505e1675bac3a7bc48c9ead8c2fb863a7400ef6e51ba00598021406fc57a9a60"
+      },
+      "3": {
+        "id": "413c00a73187830f91e0aea0e3af65d88918470e257ec98b283ae97a1f355be7",
+        "time": "2026-10-04T00:00:00Z",
+        "tree": "2c832800bd2c9558dacfa82aa0c9c2ab5f7bd9196d84972b260594063948afb5"
+      }
+    },
+    "L": {
+      "3": {
+        "id": "413c00a73187830f91e0aea0e3af65d88918470e257ec98b283ae97a1f355be7",
+        "time": "2026-10-04T00:00:00Z",
+        "tree": "2c832800bd2c9558dacfa82aa0c9c2ab5f7bd9196d84972b260594063948afb5"
+      }
+    }
+  },
+  "restores": [
+    {
+      "policy": "H",
+      "date": 0,
+      "exit": 0,
+      "matched": 0,
+      "sha256": "a19c8d877d83184150ef57ba13126c3db926f05410650ed78087678ac50180bf",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "H",
+      "date": 1,
+      "exit": 0,
+      "matched": 1,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "H",
+      "date": 2,
+      "exit": 0,
+      "matched": 2,
+      "sha256": "e310555c9c45cb301da10efcd9ebd928ca5886c2c85af51a546b0d828197ce6f",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "H",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "sha256": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "T",
+      "date": 0,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t0]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "T",
+      "date": 1,
+      "exit": 0,
+      "matched": 1,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "T",
+      "date": 2,
+      "exit": 0,
+      "matched": 2,
+      "sha256": "e310555c9c45cb301da10efcd9ebd928ca5886c2c85af51a546b0d828197ce6f",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "T",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "sha256": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "R",
+      "date": 0,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t0]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "R",
+      "date": 1,
+      "exit": 0,
+      "matched": 1,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "R",
+      "date": 2,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t2]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "R",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "sha256": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d",
+      "files": 32,
+      "diagnostic": ""
+    },
+    {
+      "policy": "L",
+      "date": 0,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t0]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "L",
+      "date": 1,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t1]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "L",
+      "date": 2,
+      "exit": 1,
+      "matched": null,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "files": 0,
+      "diagnostic": "Fatal: failed to find snapshot: snapshot filter (Paths:[] Tags:[[t2]] Hosts:[]): no snapshot found\n"
+    },
+    {
+      "policy": "L",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "sha256": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d",
+      "files": 32,
+      "diagnostic": ""
+    }
+  ]
+}

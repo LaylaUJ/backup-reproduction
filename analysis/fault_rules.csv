@@ -1,0 +1,8 @@
+case,requests,exit_plus_date,plus_paths_and_content,plus_modes,same_as_captured
+clean,12,12,12,12,12
+byte,12,12,0,0,12
+mode,12,12,12,0,12
+rename,12,12,0,0,12
+stale,12,12,0,0,12
+stored_bit,12,0,0,0,0
+stored_loss,12,0,0,0,0

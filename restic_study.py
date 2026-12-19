@@ -6,14 +6,14 @@ import platform
 import secrets
 import sys
 import tempfile
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from experiment import DATES, PLANS, call, fingerprint, inventory, snapshots
 
 
 def timestamp(i):
-    return datetime.fromtimestamp(DATES[i], timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    return datetime.fromtimestamp(DATES[i], UTC).strftime("%Y-%m-%d %H:%M:%S")
 
 
 def runrepo(repo, *args, **opts):

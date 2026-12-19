@@ -1,0 +1,154 @@
+{
+  "name": "tz-I",
+  "os": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "duplicity": "duplicity 3.0.4 February 08, 2025",
+  "input_hashes": [
+    "a19c8d877d83184150ef57ba13126c3db926f05410650ed78087678ac50180bf",
+    "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+    "e310555c9c45cb301da10efcd9ebd928ca5886c2c85af51a546b0d828197ce6f",
+    "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d"
+  ],
+  "packet": {
+    "node": "v24.24.0",
+    "openpgpJsCommit": "12bc9727adc966444b802ea7d482b640dc9ed825",
+    "rfc9980AppendixA2": [
+      1,
+      2
+    ],
+    "packetTuples": {
+      "fields": [
+        "PKESK version",
+        "recipient algorithm",
+        "SEIPD version"
+      ],
+      "rsa": [
+        3,
+        1,
+        1
+      ],
+      "hybridRewrap": [
+        3,
+        35,
+        1
+      ],
+      "freshHybrid": [
+        6,
+        35,
+        2
+      ]
+    },
+    "rows": [
+      {
+        "file": "duplicity-full-signatures.20261002T000000Z.sigtar.gz",
+        "original": 33153,
+        "rewrap": 34057,
+        "fresh": 34106,
+        "rawSha256": "b5d2848cf76bed3f39f97bfa221396a751909b03d340fcf5bef05529bec1e312",
+        "preservedBulkSha256": "c8372cee9b608f04bce3370991bad1856777393fc346477dc8f9c13d8424d7a5",
+        "replacedBulkSha256": "2f93f6cae60a7074e0c7327870e04477bf7d2f8f05a137e2189ca29fa46ffd5c",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full-signatures.20261004T000000Z.sigtar.gz",
+        "original": 34003,
+        "rewrap": 34907,
+        "fresh": 34957,
+        "rawSha256": "1988a235f069b0f7525826aeb42fd9e98bbae60cb75c74668470ed2441d298a2",
+        "preservedBulkSha256": "891e8002713e4fb8eef37009eaf872b62e8b9c8cd4831d7c0024f31d0aa8166b",
+        "replacedBulkSha256": "e374ccd1cfa6f93fc41ffaf86f676f4ba10f7754919eb66546112f314794ff23",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.manifest",
+        "original": 1266,
+        "rewrap": 2170,
+        "fresh": 2223,
+        "rawSha256": "a637d80fb9a26ecf5211c90b2eb835a1d3cccb0554632e9b0e4257046ccaa08a",
+        "preservedBulkSha256": "371acab6d680aa010808f478b4f757df886ad191d1dc5a50e2f2487833def9c9",
+        "replacedBulkSha256": "558fdf7592d0741392e96434c030ddc743267b00f61f54f6136ea7739656c926",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol1.difftar.gz",
+        "original": 455318,
+        "rewrap": 456222,
+        "fresh": 456291,
+        "rawSha256": "e2de582b0bca510a4517c5b902893b266cf4d7de83721bbabd90d362df9b5962",
+        "preservedBulkSha256": "e6b7ad17c33be8c65f264c2dae4add9ae9302d31043432da1acb43aadbd24944",
+        "replacedBulkSha256": "0dc31db2c715fa0301f2900eaaf82abf67592ea9d31ea52867c06f5181cce375",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261004T000000Z.manifest",
+        "original": 1266,
+        "rewrap": 2170,
+        "fresh": 2223,
+        "rawSha256": "cfec1666fb37e5c197e2d19a5170ffd3230b526637b2bd6428ad46fae747f1aa",
+        "preservedBulkSha256": "a5935c5842cbcb01393a6573ddc17ca2e510f00bfb13761f893835f61913e4a4",
+        "replacedBulkSha256": "a484441cb8bd4b3c4403d990010dcc400590874257c35b1fc6d021ef11477ca9",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261004T000000Z.vol1.difftar.gz",
+        "original": 467217,
+        "rewrap": 468121,
+        "fresh": 468190,
+        "rawSha256": "6ae64e71fec098f5e1bce6f182636366fc93cc7ab92de75399a7cc5236a58958",
+        "preservedBulkSha256": "74d166c4a311e2282d64099660b98e0ba2fbfdaa5bf281d6ee35ba2a1e3aa744",
+        "replacedBulkSha256": "3a1c1f400bc3df512a0b22124f8b0173fbabdc49aed9abc88ffb0cd3cc2b1f85",
+        "exact": true
+      }
+    ]
+  },
+  "restores": [
+    {
+      "case": "fresh",
+      "date": 0,
+      "exit": 0,
+      "matched": 1,
+      "outcome": "Wrong-version",
+      "files": 32,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "accepted": 6,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 1,
+      "exit": 0,
+      "matched": 1,
+      "outcome": "Exact",
+      "files": 32,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "accepted": 6,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 2,
+      "exit": 0,
+      "matched": 1,
+      "outcome": "Wrong-version",
+      "files": 32,
+      "sha256": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9",
+      "accepted": 6,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "outcome": "Exact",
+      "files": 32,
+      "sha256": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d",
+      "accepted": 6,
+      "denied": 0,
+      "diagnostic": ""
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+rule,accepted,false_accepts,false_rejects,invalid_all,invalid_without_controls
+exit,40,16,0,28,24
+manifest,26,2,0,2,0
+both,24,0,0,0,0
+inventory,24,0,0,0,0

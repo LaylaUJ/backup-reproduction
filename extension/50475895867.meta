@@ -1,0 +1,77 @@
+{
+  "head_sha": "395a1e5d8976566550a31a5a9004866f8007af1c",
+  "html_url": "https://github.com/LaylaUJ/backup-reproduction/actions/runs/50475895867",
+  "conclusion": "success",
+  "created_at": "2026-12-19T10:23:35Z",
+  "run_attempt": 1,
+  "jobs": [
+    {
+      "name": "test (dup-tz)",
+      "html_url": "https://github.com/LaylaUJ/backup-reproduction/actions/runs/50475895867/job/155747101933",
+      "started_at": "2026-12-19T10:23:42Z",
+      "completed_at": "2026-12-19T10:24:46Z",
+      "conclusion": "success"
+    },
+    {
+      "name": "test (dup-taxi)",
+      "html_url": "https://github.com/LaylaUJ/backup-reproduction/actions/runs/50475895867/job/155747102204",
+      "started_at": "2026-12-19T10:23:43Z",
+      "completed_at": "2026-12-19T10:25:28Z",
+      "conclusion": "success"
+    },
+    {
+      "name": "test (restic-tz)",
+      "html_url": "https://github.com/LaylaUJ/backup-reproduction/actions/runs/50475895867/job/155747102220",
+      "started_at": "2026-12-19T10:23:43Z",
+      "completed_at": "2026-12-19T10:24:36Z",
+      "conclusion": "success"
+    },
+    {
+      "name": "test (restic-taxi)",
+      "html_url": "https://github.com/LaylaUJ/backup-reproduction/actions/runs/50475895867/job/155747102259",
+      "started_at": "2026-12-19T10:23:45Z",
+      "completed_at": "2026-12-19T10:24:53Z",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": {
+    "evidence-dup-taxi": {
+      "id": 17304847792,
+      "digest": "sha256:1c65346330ebd5ae7d4b0184a6af7fbf3e2c4c8df414f24856fc87280223ccdd",
+      "records": {
+        "taxi-F.json": "2137dc40a2a7d2b94ea30773f92c2f2075ba7905866c3db57b964d16664b5367",
+        "taxi-H.json": "b1c1547c810188fae0a32a80debf17e266f6c3951c019e6ab4d2aa7c79182364",
+        "taxi-I.json": "e3ee233bfee70968c0e7cb49803b01b245982b7a8d5b514992f02b19381e85a7",
+        "taxi-L.json": "d2de5bb04fb3aa20cf5f0015ab9531536ef1d52ec246372246d1fd9ed69f6a7f",
+        "taxi-R.json": "b4e598f1437c70a6fe09b6c6c31b5a540644306c64677477f5916d7e68fc487f",
+        "taxi-T.json": "66c3dde7ff8d43d69413f42e6f60e057722569398f05e045b7f7b12bccd2ab34"
+      }
+    },
+    "evidence-restic-taxi": {
+      "id": 17304699262,
+      "digest": "sha256:24e7138ba4c81d74dcd6a9779a91befb3fdb01a8c33620e8f0233b0ebeea4078",
+      "records": {
+        "restic-taxi.json": "58ba891fce488274cc13ff4e80456ee8b0030ead2afabcf078c48fee9f0aaac7"
+      }
+    },
+    "evidence-dup-tz": {
+      "id": 17304618798,
+      "digest": "sha256:886fc102967e4ee6b9af955f5c130e366a0dcbd6fe8e94259edc02ec39b4dbfd",
+      "records": {
+        "tz-F.json": "85269a1d3b65f8b53c35cfafc13e23d7e60782ab5c38320080a0988452d9a285",
+        "tz-H.json": "fd98e74bd21f7bc49543260c4808ac40fc9f291a9fa861cfe82b4b18f7860d74",
+        "tz-I.json": "3efdf1882097992c85882ca6ddea2f241dca30d4ada1b55cf0fdd27df0ecb8aa",
+        "tz-L.json": "6a3865a60b9abacb881c4f02083eef7590c5d12ac043eb54d077ca8b9c73ec2c",
+        "tz-R.json": "b21a380dcd0830ef9cf6d7dee54ff70694327301f10d9b1e1bce3c2a2ba014ea",
+        "tz-T.json": "49bf675a5d555a4de3b5616ad72bfead1d2d2ad2724acfe76e85bbcf89df00b0"
+      }
+    },
+    "evidence-restic-tz": {
+      "id": 17304174455,
+      "digest": "sha256:9b55df664faf5c09d847029cbedfa7272b7c159b81264b278ec370e34cb4395a",
+      "records": {
+        "restic-tz.json": "2a5c4a3caddafd8133d468eac99e06bb554a685db3eb7ee1e31c525df348bc9f"
+      }
+    }
+  }
+}

@@ -1,0 +1,241 @@
+workload,candidates,required_dates,rule,eligible,selected,bytes,valid
+linux,HTRILF,0,exit,HTRIL,L,250750073,False
+linux,HTRILF,0,manifest,H,H,281201691,True
+linux,HTRILF,0,both,H,H,281201691,True
+linux,HTRILF,0,inventory,H,H,281201691,True
+linux,HTRILF,1,exit,HTRIL,L,250750073,False
+linux,HTRILF,1,manifest,HTRI,R,281168986,True
+linux,HTRILF,1,both,HTRI,R,281168986,True
+linux,HTRILF,1,inventory,HTRI,R,281168986,True
+linux,HTRILF,0 1,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 1,manifest,H,H,281201691,True
+linux,HTRILF,0 1,both,H,H,281201691,True
+linux,HTRILF,0 1,inventory,H,H,281201691,True
+linux,HTRILF,2,exit,HTRIL,L,250750073,False
+linux,HTRILF,2,manifest,HT,T,281189709,True
+linux,HTRILF,2,both,HT,T,281189709,True
+linux,HTRILF,2,inventory,HT,T,281189709,True
+linux,HTRILF,0 2,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 2,manifest,H,H,281201691,True
+linux,HTRILF,0 2,both,H,H,281201691,True
+linux,HTRILF,0 2,inventory,H,H,281201691,True
+linux,HTRILF,1 2,exit,HTRIL,L,250750073,False
+linux,HTRILF,1 2,manifest,HT,T,281189709,True
+linux,HTRILF,1 2,both,HT,T,281189709,True
+linux,HTRILF,1 2,inventory,HT,T,281189709,True
+linux,HTRILF,0 1 2,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 1 2,manifest,H,H,281201691,True
+linux,HTRILF,0 1 2,both,H,H,281201691,True
+linux,HTRILF,0 1 2,inventory,H,H,281201691,True
+linux,HTRILF,3,exit,HTRIL,L,250750073,True
+linux,HTRILF,3,manifest,HTRILF,F,25845,False
+linux,HTRILF,3,both,HTRIL,L,250750073,True
+linux,HTRILF,3,inventory,HTRIL,L,250750073,True
+linux,HTRILF,0 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 3,manifest,H,H,281201691,True
+linux,HTRILF,0 3,both,H,H,281201691,True
+linux,HTRILF,0 3,inventory,H,H,281201691,True
+linux,HTRILF,1 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,1 3,manifest,HTRI,R,281168986,True
+linux,HTRILF,1 3,both,HTRI,R,281168986,True
+linux,HTRILF,1 3,inventory,HTRI,R,281168986,True
+linux,HTRILF,0 1 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 1 3,manifest,H,H,281201691,True
+linux,HTRILF,0 1 3,both,H,H,281201691,True
+linux,HTRILF,0 1 3,inventory,H,H,281201691,True
+linux,HTRILF,2 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,2 3,manifest,HT,T,281189709,True
+linux,HTRILF,2 3,both,HT,T,281189709,True
+linux,HTRILF,2 3,inventory,HT,T,281189709,True
+linux,HTRILF,0 2 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 2 3,manifest,H,H,281201691,True
+linux,HTRILF,0 2 3,both,H,H,281201691,True
+linux,HTRILF,0 2 3,inventory,H,H,281201691,True
+linux,HTRILF,1 2 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,1 2 3,manifest,HT,T,281189709,True
+linux,HTRILF,1 2 3,both,HT,T,281189709,True
+linux,HTRILF,1 2 3,inventory,HT,T,281189709,True
+linux,HTRILF,0 1 2 3,exit,HTRIL,L,250750073,False
+linux,HTRILF,0 1 2 3,manifest,H,H,281201691,True
+linux,HTRILF,0 1 2 3,both,H,H,281201691,True
+linux,HTRILF,0 1 2 3,inventory,H,H,281201691,True
+linux,HTRI,0,exit,HTRI,R,281168986,False
+linux,HTRI,0,manifest,H,H,281201691,True
+linux,HTRI,0,both,H,H,281201691,True
+linux,HTRI,0,inventory,H,H,281201691,True
+linux,HTRI,1,exit,HTRI,R,281168986,True
+linux,HTRI,1,manifest,HTRI,R,281168986,True
+linux,HTRI,1,both,HTRI,R,281168986,True
+linux,HTRI,1,inventory,HTRI,R,281168986,True
+linux,HTRI,0 1,exit,HTRI,R,281168986,False
+linux,HTRI,0 1,manifest,H,H,281201691,True
+linux,HTRI,0 1,both,H,H,281201691,True
+linux,HTRI,0 1,inventory,H,H,281201691,True
+linux,HTRI,2,exit,HTRI,R,281168986,False
+linux,HTRI,2,manifest,HT,T,281189709,True
+linux,HTRI,2,both,HT,T,281189709,True
+linux,HTRI,2,inventory,HT,T,281189709,True
+linux,HTRI,0 2,exit,HTRI,R,281168986,False
+linux,HTRI,0 2,manifest,H,H,281201691,True
+linux,HTRI,0 2,both,H,H,281201691,True
+linux,HTRI,0 2,inventory,H,H,281201691,True
+linux,HTRI,1 2,exit,HTRI,R,281168986,False
+linux,HTRI,1 2,manifest,HT,T,281189709,True
+linux,HTRI,1 2,both,HT,T,281189709,True
+linux,HTRI,1 2,inventory,HT,T,281189709,True
+linux,HTRI,0 1 2,exit,HTRI,R,281168986,False
+linux,HTRI,0 1 2,manifest,H,H,281201691,True
+linux,HTRI,0 1 2,both,H,H,281201691,True
+linux,HTRI,0 1 2,inventory,H,H,281201691,True
+linux,HTRI,3,exit,HTRI,R,281168986,True
+linux,HTRI,3,manifest,HTRI,R,281168986,True
+linux,HTRI,3,both,HTRI,R,281168986,True
+linux,HTRI,3,inventory,HTRI,R,281168986,True
+linux,HTRI,0 3,exit,HTRI,R,281168986,False
+linux,HTRI,0 3,manifest,H,H,281201691,True
+linux,HTRI,0 3,both,H,H,281201691,True
+linux,HTRI,0 3,inventory,H,H,281201691,True
+linux,HTRI,1 3,exit,HTRI,R,281168986,True
+linux,HTRI,1 3,manifest,HTRI,R,281168986,True
+linux,HTRI,1 3,both,HTRI,R,281168986,True
+linux,HTRI,1 3,inventory,HTRI,R,281168986,True
+linux,HTRI,0 1 3,exit,HTRI,R,281168986,False
+linux,HTRI,0 1 3,manifest,H,H,281201691,True
+linux,HTRI,0 1 3,both,H,H,281201691,True
+linux,HTRI,0 1 3,inventory,H,H,281201691,True
+linux,HTRI,2 3,exit,HTRI,R,281168986,False
+linux,HTRI,2 3,manifest,HT,T,281189709,True
+linux,HTRI,2 3,both,HT,T,281189709,True
+linux,HTRI,2 3,inventory,HT,T,281189709,True
+linux,HTRI,0 2 3,exit,HTRI,R,281168986,False
+linux,HTRI,0 2 3,manifest,H,H,281201691,True
+linux,HTRI,0 2 3,both,H,H,281201691,True
+linux,HTRI,0 2 3,inventory,H,H,281201691,True
+linux,HTRI,1 2 3,exit,HTRI,R,281168986,False
+linux,HTRI,1 2 3,manifest,HT,T,281189709,True
+linux,HTRI,1 2 3,both,HT,T,281189709,True
+linux,HTRI,1 2 3,inventory,HT,T,281189709,True
+linux,HTRI,0 1 2 3,exit,HTRI,R,281168986,False
+linux,HTRI,0 1 2 3,manifest,H,H,281201691,True
+linux,HTRI,0 1 2 3,both,H,H,281201691,True
+linux,HTRI,0 1 2 3,inventory,H,H,281201691,True
+gov,HTRILF,0,exit,HTRIL,L,4942122,False
+gov,HTRILF,0,manifest,H,H,12728214,True
+gov,HTRILF,0,both,H,H,12728214,True
+gov,HTRILF,0,inventory,H,H,12728214,True
+gov,HTRILF,1,exit,HTRIL,L,4942122,False
+gov,HTRILF,1,manifest,HTRI,R,8004774,True
+gov,HTRILF,1,both,HTRI,R,8004774,True
+gov,HTRILF,1,inventory,HTRI,R,8004774,True
+gov,HTRILF,0 1,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 1,manifest,H,H,12728214,True
+gov,HTRILF,0 1,both,H,H,12728214,True
+gov,HTRILF,0 1,inventory,H,H,12728214,True
+gov,HTRILF,2,exit,HTRIL,L,4942122,False
+gov,HTRILF,2,manifest,HT,T,9752687,True
+gov,HTRILF,2,both,HT,T,9752687,True
+gov,HTRILF,2,inventory,HT,T,9752687,True
+gov,HTRILF,0 2,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 2,manifest,H,H,12728214,True
+gov,HTRILF,0 2,both,H,H,12728214,True
+gov,HTRILF,0 2,inventory,H,H,12728214,True
+gov,HTRILF,1 2,exit,HTRIL,L,4942122,False
+gov,HTRILF,1 2,manifest,HT,T,9752687,True
+gov,HTRILF,1 2,both,HT,T,9752687,True
+gov,HTRILF,1 2,inventory,HT,T,9752687,True
+gov,HTRILF,0 1 2,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 1 2,manifest,H,H,12728214,True
+gov,HTRILF,0 1 2,both,H,H,12728214,True
+gov,HTRILF,0 1 2,inventory,H,H,12728214,True
+gov,HTRILF,3,exit,HTRIL,L,4942122,True
+gov,HTRILF,3,manifest,HTRILF,F,2316501,False
+gov,HTRILF,3,both,HTRIL,L,4942122,True
+gov,HTRILF,3,inventory,HTRIL,L,4942122,True
+gov,HTRILF,0 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 3,manifest,H,H,12728214,True
+gov,HTRILF,0 3,both,H,H,12728214,True
+gov,HTRILF,0 3,inventory,H,H,12728214,True
+gov,HTRILF,1 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,1 3,manifest,HTRI,R,8004774,True
+gov,HTRILF,1 3,both,HTRI,R,8004774,True
+gov,HTRILF,1 3,inventory,HTRI,R,8004774,True
+gov,HTRILF,0 1 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 1 3,manifest,H,H,12728214,True
+gov,HTRILF,0 1 3,both,H,H,12728214,True
+gov,HTRILF,0 1 3,inventory,H,H,12728214,True
+gov,HTRILF,2 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,2 3,manifest,HT,T,9752687,True
+gov,HTRILF,2 3,both,HT,T,9752687,True
+gov,HTRILF,2 3,inventory,HT,T,9752687,True
+gov,HTRILF,0 2 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 2 3,manifest,H,H,12728214,True
+gov,HTRILF,0 2 3,both,H,H,12728214,True
+gov,HTRILF,0 2 3,inventory,H,H,12728214,True
+gov,HTRILF,1 2 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,1 2 3,manifest,HT,T,9752687,True
+gov,HTRILF,1 2 3,both,HT,T,9752687,True
+gov,HTRILF,1 2 3,inventory,HT,T,9752687,True
+gov,HTRILF,0 1 2 3,exit,HTRIL,L,4942122,False
+gov,HTRILF,0 1 2 3,manifest,H,H,12728214,True
+gov,HTRILF,0 1 2 3,both,H,H,12728214,True
+gov,HTRILF,0 1 2 3,inventory,H,H,12728214,True
+gov,HTRI,0,exit,HTRI,R,8004774,False
+gov,HTRI,0,manifest,H,H,12728214,True
+gov,HTRI,0,both,H,H,12728214,True
+gov,HTRI,0,inventory,H,H,12728214,True
+gov,HTRI,1,exit,HTRI,R,8004774,True
+gov,HTRI,1,manifest,HTRI,R,8004774,True
+gov,HTRI,1,both,HTRI,R,8004774,True
+gov,HTRI,1,inventory,HTRI,R,8004774,True
+gov,HTRI,0 1,exit,HTRI,R,8004774,False
+gov,HTRI,0 1,manifest,H,H,12728214,True
+gov,HTRI,0 1,both,H,H,12728214,True
+gov,HTRI,0 1,inventory,H,H,12728214,True
+gov,HTRI,2,exit,HTRI,R,8004774,False
+gov,HTRI,2,manifest,HT,T,9752687,True
+gov,HTRI,2,both,HT,T,9752687,True
+gov,HTRI,2,inventory,HT,T,9752687,True
+gov,HTRI,0 2,exit,HTRI,R,8004774,False
+gov,HTRI,0 2,manifest,H,H,12728214,True
+gov,HTRI,0 2,both,H,H,12728214,True
+gov,HTRI,0 2,inventory,H,H,12728214,True
+gov,HTRI,1 2,exit,HTRI,R,8004774,False
+gov,HTRI,1 2,manifest,HT,T,9752687,True
+gov,HTRI,1 2,both,HT,T,9752687,True
+gov,HTRI,1 2,inventory,HT,T,9752687,True
+gov,HTRI,0 1 2,exit,HTRI,R,8004774,False
+gov,HTRI,0 1 2,manifest,H,H,12728214,True
+gov,HTRI,0 1 2,both,H,H,12728214,True
+gov,HTRI,0 1 2,inventory,H,H,12728214,True
+gov,HTRI,3,exit,HTRI,R,8004774,True
+gov,HTRI,3,manifest,HTRI,R,8004774,True
+gov,HTRI,3,both,HTRI,R,8004774,True
+gov,HTRI,3,inventory,HTRI,R,8004774,True
+gov,HTRI,0 3,exit,HTRI,R,8004774,False
+gov,HTRI,0 3,manifest,H,H,12728214,True
+gov,HTRI,0 3,both,H,H,12728214,True
+gov,HTRI,0 3,inventory,H,H,12728214,True
+gov,HTRI,1 3,exit,HTRI,R,8004774,True
+gov,HTRI,1 3,manifest,HTRI,R,8004774,True
+gov,HTRI,1 3,both,HTRI,R,8004774,True
+gov,HTRI,1 3,inventory,HTRI,R,8004774,True
+gov,HTRI,0 1 3,exit,HTRI,R,8004774,False
+gov,HTRI,0 1 3,manifest,H,H,12728214,True
+gov,HTRI,0 1 3,both,H,H,12728214,True
+gov,HTRI,0 1 3,inventory,H,H,12728214,True
+gov,HTRI,2 3,exit,HTRI,R,8004774,False
+gov,HTRI,2 3,manifest,HT,T,9752687,True
+gov,HTRI,2 3,both,HT,T,9752687,True
+gov,HTRI,2 3,inventory,HT,T,9752687,True
+gov,HTRI,0 2 3,exit,HTRI,R,8004774,False
+gov,HTRI,0 2 3,manifest,H,H,12728214,True
+gov,HTRI,0 2 3,both,H,H,12728214,True
+gov,HTRI,0 2 3,inventory,H,H,12728214,True
+gov,HTRI,1 2 3,exit,HTRI,R,8004774,False
+gov,HTRI,1 2 3,manifest,HT,T,9752687,True
+gov,HTRI,1 2 3,both,HT,T,9752687,True
+gov,HTRI,1 2 3,inventory,HT,T,9752687,True
+gov,HTRI,0 1 2 3,exit,HTRI,R,8004774,False
+gov,HTRI,0 1 2 3,manifest,H,H,12728214,True
+gov,HTRI,0 1 2 3,both,H,H,12728214,True
+gov,HTRI,0 1 2 3,inventory,H,H,12728214,True

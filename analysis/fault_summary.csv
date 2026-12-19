@@ -1,0 +1,15 @@
+engine,case,attempts,zero_exit,exact,matches_capture
+duplicity,clean,6,6,6,6
+duplicity,byte,6,6,0,6
+duplicity,mode,6,6,0,6
+duplicity,rename,6,6,0,6
+duplicity,stale,6,6,0,6
+duplicity,stored_bit,6,0,0,0
+duplicity,stored_loss,6,0,0,0
+restic,clean,6,6,6,6
+restic,byte,6,6,0,6
+restic,mode,6,6,0,6
+restic,rename,6,6,0,6
+restic,stale,6,6,0,6
+restic,stored_bit,6,0,0,0
+restic,stored_loss,6,0,0,0
