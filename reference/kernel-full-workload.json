@@ -1,0 +1,60 @@
+{
+  "benchmark_family": "Linux kernel version-history workload (LNX family); complete four releases, not exact external dataset",
+  "release_tags": [
+    "v6.12",
+    "v6.12.1",
+    "v6.12.2",
+    "v6.12.3"
+  ],
+  "source": "https://cdn.kernel.org/pub/linux/kernel/v6.x/",
+  "archive_sha256": {
+    "linux-6.12.tar.xz": "b1a2562be56e42afb3f8489d4c2a7ac472ac23098f1ef1c1e40da601f54625eb",
+    "patch-6.12.1.xz": "7013d2a29f02ca7508c7d6264afafdc0c0ee38cf5eef350e7b7f34f1393f2518",
+    "patch-6.12.2.xz": "c7655b5876c1e3274945091ff124e930567611939b2a3619a5a6c297ba783c14",
+    "patch-6.12.3.xz": "f1e8e172be21898ffed767271ec5cb3c441d0877d1d559e80ce0e8d237fc69d9"
+  },
+  "provenance": "Matched canonical kernel.org published hashes; signature trust not separately verified",
+  "selected_paths": [
+    "ALL PATHS"
+  ],
+  "timestamps": "experiment UTC dates, not kernel release dates",
+  "inventories": [
+    {
+      "paths": 86680,
+      "bytes": 1476498481,
+      "symlinks": 62
+    },
+    {
+      "paths": 86680,
+      "bytes": 1476498864,
+      "symlinks": 62
+    },
+    {
+      "paths": 86680,
+      "bytes": 1476686653,
+      "symlinks": 62
+    },
+    {
+      "paths": 86680,
+      "bytes": 1476686624,
+      "symlinks": 62
+    }
+  ],
+  "transitions": [
+    {
+      "added": 0,
+      "removed": 0,
+      "changed": 4
+    },
+    {
+      "added": 2,
+      "removed": 2,
+      "changed": 892
+    },
+    {
+      "added": 0,
+      "removed": 0,
+      "changed": 2
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "a2-secret.asc": {
+    "armored_sha256": "ac7f64d473cdb37b9df22a466ffae0524938c32161f138a0460c1f1eef75a419",
+    "decoded_sha256": "702745edcce08c59ed214d501ee9125b5dc752054fc3e0577234a5f5b1bc7dc4"
+  },
+  "a2-cert.asc": {
+    "armored_sha256": "4ff0c22f4a9fd0c02fa64bb0faea1806743a030455225f1af4c9ee4e4981dc95",
+    "decoded_sha256": "3876bdc5677eaee1955cd874ab9f3819f76a0f782a838dfde3918212cd6d7b49"
+  },
+  "a2-seipd1.asc": {
+    "armored_sha256": "c7e1433d60b2026b2df2a34a17ee70e65d5bd662b9190e433651283e2cc41e71",
+    "decoded_sha256": "70d29e63027b6b9f530ac9963d37c5e6167050c2c51f12de540da6e31fec99b9"
+  },
+  "a2-seipd2.asc": {
+    "armored_sha256": "6198f32382a1ce432fc5b7cf5fa8c99b7e3660a943696edfbfb3fc75b8dd098c",
+    "decoded_sha256": "396c7ef7a048f76df679d04884f32ecbd2a8540b07c1acbf7961b107b94c9c0b"
+  },
+  "expected_plaintext_sha256": "41920b348e0c6ff2ef9b7e3ee9308726aa5250fa717883e073ff6a936a9325a4"
+}

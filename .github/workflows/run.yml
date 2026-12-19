@@ -1,0 +1,43 @@
+name: Reproduce
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: JSON array of experiments
+        default: '["migration","H","T","R","I","L","F","gov"]'
+        required: true
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      matrix:
+        task: ${{ fromJSON(inputs.jobs) }}
+    container: debian:trixie-slim
+    steps:
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git curl ca-certificates duplicity xz-utils gpg
+          duplicity --version | grep '3.0.4'
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.24.0
+      - run: bash build.sh
+      - name: Measure
+        env:
+          TASK: ${{ matrix.task }}
+        run: |
+          mkdir runs
+          python3 -u experiment.py "$TASK"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: results-${{ matrix.task }}
+          path: runs/*.json
+          if-no-files-found: warn
