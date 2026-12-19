@@ -1,0 +1,70 @@
+{
+  "taxi": [
+    {
+      "name": "green_tripdata_2024-01.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-01.parquet",
+      "sha256": "1512a953bed564ac68dcb622827424dfb4f68ad93c2a4572e50ef6ab0b09c1ad",
+      "files": 1,
+      "bytes": 1362284,
+      "inventory": "628a2e345faf82f504f65879c0b57b9a45c284c7f3ebe3f44396e1c1af3ec6d1"
+    },
+    {
+      "name": "green_tripdata_2024-02.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-02.parquet",
+      "sha256": "cb7eb405ee7e795c9fd6b8ad1b291f46f4e0a1cd60a57067b0aaca2420e8bc5d",
+      "files": 1,
+      "bytes": 1283805,
+      "inventory": "93fd84e537bd1d0b563f981ec96119c0da7208c9374c31f7c24cffa11ea0e797"
+    },
+    {
+      "name": "green_tripdata_2024-03.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-03.parquet",
+      "sha256": "43dedd66dd556acfc38da679a174b6adc32e01dd6dccad14bdfdf1521a14abed",
+      "files": 1,
+      "bytes": 1372372,
+      "inventory": "59dbb8074a22f4f18f8b8af0dcd99a82170ae42af5dfc7e7c6f3528bc1857c86"
+    },
+    {
+      "name": "green_tripdata_2024-04.parquet",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/green_tripdata_2024-04.parquet",
+      "sha256": "af174977258a02f8f44c37534abc9a8b4eaa5ec6d2f9c2bc49782327628b608c",
+      "files": 1,
+      "bytes": 1346502,
+      "inventory": "3c044c23f40887b0cc9e762c6a9f63a1354820af1e28e74637b9e1cab9df8b97"
+    }
+  ],
+  "tz": [
+    {
+      "name": "tzdata2023d.tar.gz",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2023d.tar.gz",
+      "sha256": "dbca21970b0a8b8c0ceceec1d7b91fa903be0f6eca5ae732b5329672232a08f3",
+      "files": 32,
+      "bytes": 1323896,
+      "inventory": "a19c8d877d83184150ef57ba13126c3db926f05410650ed78087678ac50180bf"
+    },
+    {
+      "name": "tzdata2024a.tar.gz",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2024a.tar.gz",
+      "sha256": "0d0434459acbd2059a7a8da1f3304a84a86591f6ed69c6248fffa502b6edffe3",
+      "files": 32,
+      "bytes": 1328430,
+      "inventory": "cc4bdc283b54ff2f6938996e80c55721947b3963537d05488769ae308df449c9"
+    },
+    {
+      "name": "tzdata2024b.tar.gz",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2024b.tar.gz",
+      "sha256": "70e754db126a8d0db3d16d6b4cb5f7ec1e04d5f261255e4558a67fe92d39e550",
+      "files": 32,
+      "bytes": 1352916,
+      "inventory": "e310555c9c45cb301da10efcd9ebd928ca5886c2c85af51a546b0d828197ce6f"
+    },
+    {
+      "name": "tzdata2025a.tar.gz",
+      "url": "https://data.iana.org/time-zones/releases/tzdata2025a.tar.gz",
+      "sha256": "4d5fcbc72c7c450ebfe0b659bd0f1c02fbf52fd7f517a9ea13fe71c21eb5f0d0",
+      "files": 32,
+      "bytes": 1363419,
+      "inventory": "3d76099f3d531649a93cb6ef2eb4c623b0acf23c3971eb45fe90dd71ce63784d"
+    }
+  ]
+}

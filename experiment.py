@@ -146,8 +146,8 @@ def snapshots(root, gov):
     return trees
 
 
-def measure(root, trees, policy, gov):
-    name = ("gov-" if gov else "linux-") + policy
+def measure(root, trees, policy, gov, workload=None):
+    name = (workload or ("gov" if gov else "linux")) + "-" + policy
     plan = PLANS["H" if policy == "migration" else policy]
     with tempfile.TemporaryDirectory(dir=root) as temp:
         base = Path(temp)

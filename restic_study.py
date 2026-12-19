@@ -1,9 +1,15 @@
 """Native Restic restore by exact time tag, with progressive snapshot removal."""
 
-import json, os, secrets, sys, tempfile, platform
+import json
+import os
+import platform
+import secrets
+import sys
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
-from experiment import DATES, PLANS, call, inventory, fingerprint, snapshots
+
+from experiment import DATES, PLANS, call, fingerprint, inventory, snapshots
 
 
 def timestamp(i):
@@ -36,13 +42,13 @@ def backup(repo, source, i):
 
 def observe(p, out, trees):
     files = inventory(out)
-    return dict(
-        exit=p.returncode,
-        matched=next((i for i, t in enumerate(trees) if t == files), None),
-        sha256=fingerprint(files),
-        files=len(files),
-        diagnostic=p.stderr.decode(errors="replace")[-500:] if p.returncode else "",
-    )
+    return {
+        "exit": p.returncode,
+        "matched": next((i for i, t in enumerate(trees) if t == files), None),
+        "sha256": fingerprint(files),
+        "files": len(files),
+        "diagnostic": p.stderr.decode(errors="replace")[-500:] if p.returncode else "",
+    }
 
 
 def restore(repo, i, out):
@@ -73,21 +79,25 @@ def study(root, w, trees):
     for i in range(4):
         print("backing up", w, i)
         backup(repo, root / f"s{i}", i)
-    record = dict(
-        workload=w,
-        engine=call("restic", "version").stdout.decode().strip(),
-        os=platform.platform(),
-        inputs=list(map(fingerprint, trees)),
-        catalogs={},
-        restores=[],
-    )
+    record = {
+        "workload": w,
+        "engine": call("restic", "version").stdout.decode().strip(),
+        "os": platform.platform(),
+        "inputs": list(map(fingerprint, trees)),
+        "catalogs": {},
+        "restores": [],
+    }
     for policy in "HTRL":
         keep = PLANS[policy]
 
         def catalog():
             entries = json.loads(runrepo(repo, "snapshots", "--json").stdout)
             return {
-                int(s["tags"][0][1:]): dict(id=s["id"], time=s["time"], tree=s["tree"])
+                int(s["tags"][0][1:]): {
+                    "id": s["id"],
+                    "time": s["time"],
+                    "tree": s["tree"],
+                }
                 for s in entries
             }
 
