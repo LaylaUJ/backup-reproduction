@@ -180,7 +180,7 @@ function update(){
 }
 document.querySelectorAll('input').forEach(x=>x.addEventListener('change',update));update();
 </script></html>"""
-    Path("comparison.html").write_text(out, encoding="utf-8")
+    Path("comparison.html").write_text(out, encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
