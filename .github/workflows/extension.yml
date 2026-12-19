@@ -1,0 +1,51 @@
+name: Extension
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        required: true
+        description: JSON list of engine and workload pairs
+        default: '["restic-linux","restic-gov"]'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    container: debian:trixie-slim
+    strategy:
+      fail-fast: false
+      matrix:
+        task: ${{ fromJSON(inputs.jobs) }}
+    steps:
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git curl ca-certificates duplicity restic xz-utils gpg
+          restic version
+          duplicity --version | grep '3.0.4'
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        if: startsWith(matrix.task, 'dup-')
+        with:
+          node-version: 24.24.0
+      - run: bash build.sh
+        if: startsWith(matrix.task, 'dup-')
+      - name: Measure
+        env:
+          TASK: ${{ matrix.task }}
+        run: |
+          mkdir runs
+          case "$TASK" in
+            restic-*) python3 -u restic_study.py "${TASK#*-}" ;;
+            dup-*) python3 -u workloads.py "${TASK#*-}" ;;
+            fault-*) python3 -u fault_study.py "${TASK#*-}" ;;
+            *) exit 2 ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.task }}
+          path: runs/*.json
+          if-no-files-found: error
