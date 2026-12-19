@@ -1,0 +1,414 @@
+{
+  "name": "linux-T",
+  "os": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "duplicity": "duplicity 3.0.4 February 08, 2025",
+  "input_hashes": [
+    "8739d668cd8d0544dd08c6fc6dd68b7a445e0a7ac635e407ddf24267736a3e00",
+    "5d67f9252c06b864d901c88a41e6333c124441c8249b85e43f6165785ee16bf3",
+    "d4cb3d3b9a96c8f6265a539a483c99417c28d39fdeea548904bcff923178fe31",
+    "dd43296f92aeb7cffe9b7d1d0d85e47e2d6ca99f10f4f270fe405a5bce58d2a8"
+  ],
+  "packet": {
+    "node": "v24.24.0",
+    "openpgpJsCommit": "12bc9727adc966444b802ea7d482b640dc9ed825",
+    "rfc9980AppendixA2": [
+      1,
+      2
+    ],
+    "packetTuples": {
+      "fields": [
+        "PKESK version",
+        "recipient algorithm",
+        "SEIPD version"
+      ],
+      "rsa": [
+        3,
+        1,
+        1
+      ],
+      "hybridRewrap": [
+        3,
+        35,
+        1
+      ],
+      "freshHybrid": [
+        6,
+        35,
+        2
+      ]
+    },
+    "rows": [
+      {
+        "file": "duplicity-full-signatures.20261002T000000Z.sigtar.gz",
+        "original": 28914826,
+        "rewrap": 28915730,
+        "fresh": 28917543,
+        "rawSha256": "c9e7ccc7668c107c83753afc951894cc619d58e12791d81413dc3d689427afc1",
+        "preservedBulkSha256": "7f828ac9964c46bdac70633951dab87681b488812e9204e82ecee7a4fee9387e",
+        "replacedBulkSha256": "31790e83f556cfafb5ab16394f88cd627bc9ac360000f3f51facf496f811d2eb",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.manifest",
+        "original": 4541847,
+        "rewrap": 4542751,
+        "fresh": 4543076,
+        "rawSha256": "0433b346ba44999bb1dfa2ac09c5e31daf875efc6926d2c44b23ab5519bc8299",
+        "preservedBulkSha256": "df45521c0398d690b0af38ce324b0f54445d5f1282d0d567b9ac7768ce615bf2",
+        "replacedBulkSha256": "db56e971822110948b6cc6442c2bb98f33ce077033382da00d9c6166e032be81",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol1.difftar.gz",
+        "original": 10443788,
+        "rewrap": 10444692,
+        "fresh": 10445369,
+        "rawSha256": "4531de0e518f367c0c2896a5682729d80847557cea730c1d8c1e70b6ccd194fe",
+        "preservedBulkSha256": "4a80ff397bdb940374b3c72a0a9dc21a06ce5146105ca811557103e83a92232f",
+        "replacedBulkSha256": "b283325c3a414a9e4200ddcefe745d1f5d0dc240962b8f24e1bcb27ae4f577ba",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol10.difftar.gz",
+        "original": 10447741,
+        "rewrap": 10448645,
+        "fresh": 10449322,
+        "rawSha256": "3678f976fdda1e725965202dc09c2bfcf244d023ac4d73bdfdb7e66122a2ad6e",
+        "preservedBulkSha256": "79070de047a5419448b6a225c161b20eaf3aea259251ecd252a2d1b7b0dadefb",
+        "replacedBulkSha256": "889da3af3a996cbd76323aecf06cfbc3730d0699ebe3f18d038c419b74b0423d",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol11.difftar.gz",
+        "original": 10452855,
+        "rewrap": 10453759,
+        "fresh": 10454436,
+        "rawSha256": "fa5e6b40f0e6b0bcfee6c27d6b5650149d2b7a3fd0106bafaa3449764696c995",
+        "preservedBulkSha256": "c707f1c701760c83cb1910b1536ba4c8ce8cf7b0e21907da2aa10525536c359e",
+        "replacedBulkSha256": "5ab0cd07c51d0f4aef43f68213a3ba4c283c2b91a631278c88e2bddaed7a8651",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol12.difftar.gz",
+        "original": 10452541,
+        "rewrap": 10453445,
+        "fresh": 10454122,
+        "rawSha256": "0d9a410acf78b1179c36823ab7d34f08d694c1b6ff13ac052ab88eacbcb5df1a",
+        "preservedBulkSha256": "c4fd84595ea8e191aef39edb597b8cf5d3c3e6706aa7b744df2aa3b544aed2c0",
+        "replacedBulkSha256": "2850e334f3d795635605ba0fef1b9dfce08564e5d3a1eb1522155f0dda25f5b5",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol13.difftar.gz",
+        "original": 10446000,
+        "rewrap": 10446904,
+        "fresh": 10447581,
+        "rawSha256": "6ac879ecb177b60f6424bc210252285cb7bf5da6f74cd312aecd3363e329327f",
+        "preservedBulkSha256": "56750101646aa2f8af33c4f4c6444a86a732247d5a76c5a0abe7f8f7883dbb29",
+        "replacedBulkSha256": "a544ba12452f6c105770b26519e8853c0ec9fc3ed9a10e262cdebd47324a75c5",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol14.difftar.gz",
+        "original": 10442918,
+        "rewrap": 10443822,
+        "fresh": 10444499,
+        "rawSha256": "debc3fa5da92eac685aa7a3c8c48485c048a3edcec45be402a5c8245cb598edf",
+        "preservedBulkSha256": "98f2dedaa53fd126fb335ad1092ab401a34d2d8ec1532559ae208a3cbd719e03",
+        "replacedBulkSha256": "b73bdf9819fa2781ba28151ad90a50d7258a214a482e1a76ad7a1f189c13485a",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol15.difftar.gz",
+        "original": 10434178,
+        "rewrap": 10435082,
+        "fresh": 10435759,
+        "rawSha256": "de7d6911d3c819c3bda73261751aeb861d22de740dc6bc6bee99e31d51ec3d86",
+        "preservedBulkSha256": "1551eb26b0770cdfb1c35b94fd974ef597107a5bd89fc36b7dcddbf8720a925e",
+        "replacedBulkSha256": "b09b5a3f71e888b83a3b18a7cda8544587ae775e349895ad819a72255f8e6fe4",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol16.difftar.gz",
+        "original": 10433457,
+        "rewrap": 10434361,
+        "fresh": 10435038,
+        "rawSha256": "08914bcfabb7033f59e687eeac26b8035fdd65e20693872572930a0bdb3d449e",
+        "preservedBulkSha256": "9f36a5e25ce8684617ee67044a7a7d688595f9ed70e91c162f9f9752cbcb977a",
+        "replacedBulkSha256": "1a7b8c2776e954ca60a2881dca641d049e0ed5558dbdc1e88ee12748bcbddef4",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol17.difftar.gz",
+        "original": 10444816,
+        "rewrap": 10445720,
+        "fresh": 10446397,
+        "rawSha256": "ff2201388499f6e140457826a1c340196c7e37875d164c6561e8c4c1afc7d625",
+        "preservedBulkSha256": "0aedd081cf83761207ea6b864f0f7d76830ca61c2f71817ac7c47b77835b5195",
+        "replacedBulkSha256": "dc6c8ed71c93a4d54ab6b692e9c161014b7984c07a08f31e50cfd0021712a268",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol18.difftar.gz",
+        "original": 10451723,
+        "rewrap": 10452627,
+        "fresh": 10453304,
+        "rawSha256": "59fb776176f5da32d6b641954785cdb8cb818a08fc9580913527a186468e99ae",
+        "preservedBulkSha256": "66cbd754157911ef82b0de6306ecafed00c531f029e78f033b6ceec63e8a9ddb",
+        "replacedBulkSha256": "61475a16be0dfc85156442f487a22722d5c8d43f6c92682a3646b80f3d3d8044",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol19.difftar.gz",
+        "original": 10461278,
+        "rewrap": 10462182,
+        "fresh": 10462859,
+        "rawSha256": "dd22507d786ba27e6c0ab5d6fac0f53a54c890f559b62b19ed2ec0ee368647a5",
+        "preservedBulkSha256": "b9326d4719b4bcbdd9ea220a90115ebf02abeb84666bef10dc23c4a7de6bf22f",
+        "replacedBulkSha256": "d7419462cda6fd2fa5c25ea63b01161efda4db8635af4f39ea4b19e143106e4d",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol2.difftar.gz",
+        "original": 10440699,
+        "rewrap": 10441603,
+        "fresh": 10442280,
+        "rawSha256": "1154e198aa15e01270896d67491e2a0b3fbdd7e8e4b2dc621ab274dbbcf8bdf0",
+        "preservedBulkSha256": "ab08dc41dc0aedbf5b965322611aeddab4403f7644e8d15e3b0eae4cf591f150",
+        "replacedBulkSha256": "978b9220aa6042fe4a22c42c40e043169c6458f7d78db44b058089e10e51e5cc",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol20.difftar.gz",
+        "original": 10432186,
+        "rewrap": 10433090,
+        "fresh": 10433767,
+        "rawSha256": "3aac3b9176fc308664a942b32b91e482acdad7005601679481707f4bdc871d2e",
+        "preservedBulkSha256": "b03cc1e418eeda9a194c816249453cbd5bbc7de661f4aeefdfb255d607fdac95",
+        "replacedBulkSha256": "1fc3888514f8b13805101410012c6f8b1e1748acaa883941d0156212711e8215",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol21.difftar.gz",
+        "original": 10456229,
+        "rewrap": 10457133,
+        "fresh": 10457810,
+        "rawSha256": "967e7f12c8d5bf80c3f2de2d40f12db5c3fc68608bd65d2a86d33da0d2424666",
+        "preservedBulkSha256": "62e7cf7bbaa6c4e8bae77820710f23bc72e1dca4c3068e2a2240098c16190c03",
+        "replacedBulkSha256": "239d13c2cdf29b7b8634b3ed7352a7de127d1698a0808025b586909bb6261960",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol22.difftar.gz",
+        "original": 10456020,
+        "rewrap": 10456924,
+        "fresh": 10457601,
+        "rawSha256": "92ae23e6dcba49e780bd6acdef460001dba5e65242f1215aa44afec1b4f3500d",
+        "preservedBulkSha256": "8f317f3eb6c05562c7e0ce0a7f9dcfef73e0fb77f1b42c97f12af25ac37bec41",
+        "replacedBulkSha256": "efbb07c76731522bb3457d8eb7c9e1eeaad29c83b3cd87f2da801f855dba9ad5",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol23.difftar.gz",
+        "original": 10450373,
+        "rewrap": 10451277,
+        "fresh": 10451954,
+        "rawSha256": "d2ee6a95b38a49f5ee433c929a79273802d44743de0699b477f0606d392cf9a8",
+        "preservedBulkSha256": "6b70314515983b5d3c5b93a20fadc100eef6cf32ed0755d5c311f7580a1d1ce6",
+        "replacedBulkSha256": "9c37ce468a4dd2b9c6dcba357ded1d1c790d303212955f724ac40e2689bd0f54",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol24.difftar.gz",
+        "original": 5922889,
+        "rewrap": 5923793,
+        "fresh": 5924198,
+        "rawSha256": "a1da29ebb1a109a390e7a51f421ad042b1fdffe4d237aee1dd302c5c3bf92e59",
+        "preservedBulkSha256": "3b949fee4ce26cf14259aab55fc4b46d764da30940dcac911435b6a8f96f0ec2",
+        "replacedBulkSha256": "f53c7eb662e462cdf26c1f89361329162d2829d558f172e46d6d30990e7f64b1",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol3.difftar.gz",
+        "original": 10428015,
+        "rewrap": 10428919,
+        "fresh": 10429596,
+        "rawSha256": "c46c7893def88d7c3e698b259159affdef0807d4a42e8c5e2fda4b2f3d83942a",
+        "preservedBulkSha256": "aa5e55623bf1b6fbb4cb3e6abbb5aecd1b5299be193f8b0dbfff5b9c9bda2ef4",
+        "replacedBulkSha256": "6d0b1610593cd37f5b8bda64625d180e3c6fa6da9bf6af0d0e67f657de96b3a4",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol4.difftar.gz",
+        "original": 10432512,
+        "rewrap": 10433416,
+        "fresh": 10434093,
+        "rawSha256": "eef96133fa4336d3140b1b03fae02a2764b53858e1900dba7b9beb5b7b0414de",
+        "preservedBulkSha256": "8f866ec927c5491b50be2264940d24901a87435ee8b40c22ebd1c47c5d33638e",
+        "replacedBulkSha256": "68d6851b468d85ea5d3a78d94f11e6e603aa889d5216c2bf20f3f7227113cf3d",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol5.difftar.gz",
+        "original": 10445900,
+        "rewrap": 10446804,
+        "fresh": 10447481,
+        "rawSha256": "8c5651a411137d8fa0e2d3fe4d63141159ad5f6f0822571349924ef0028bd77e",
+        "preservedBulkSha256": "de64d1b8f47a4cf5fb6ac2923906a2070501ced20f528e70d93693c1517bf9e0",
+        "replacedBulkSha256": "510710468d185269ace9308e710c837a04e485a7fdf899960d1bdd331b05a4c4",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol6.difftar.gz",
+        "original": 10433421,
+        "rewrap": 10434325,
+        "fresh": 10435002,
+        "rawSha256": "5e2cec447e2969a0043394dda7b27a425d1e4ad2ae0b7157dd6184341501ee5b",
+        "preservedBulkSha256": "2d7674681408b2f268eb0e98cb9313d8ac31295ff8e81c071494eb2e3bacfa9a",
+        "replacedBulkSha256": "29427217959925897ef23fa9dc8e552e30493fc7cb46075598a1d91e287e20ce",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol7.difftar.gz",
+        "original": 10448557,
+        "rewrap": 10449461,
+        "fresh": 10450138,
+        "rawSha256": "75327fe1a3dec9b18bb1719b2378e1c55b456570863e8c54b438caadd8207c4a",
+        "preservedBulkSha256": "4621f6f9f74220598c9c48a561dcc469e02e2e69e81cc0bea30d2632014d1792",
+        "replacedBulkSha256": "79831b874981a33b7f11585bbb6f96e03e06abd0190cd4cd7f20a200515f859c",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol8.difftar.gz",
+        "original": 10435440,
+        "rewrap": 10436344,
+        "fresh": 10437021,
+        "rawSha256": "6c70874e05151ce3a4f6376012e94588d22c987be2f0bf014ab66faea887e77c",
+        "preservedBulkSha256": "5ac7624679f35f3bf0f67d84f44dc6af1ddf68a5b5ea23ed96ad8d238ef7a309",
+        "replacedBulkSha256": "b272132e4780a68948a9f16738aff665b0bc2e8d750ecdd0bdaf21c33d3cd1ce",
+        "exact": true
+      },
+      {
+        "file": "duplicity-full.20261002T000000Z.vol9.difftar.gz",
+        "original": 10432741,
+        "rewrap": 10433645,
+        "fresh": 10434322,
+        "rawSha256": "764d14b4cfb6a5c284376e34f3e7bef0b773994952bcc40cda75e5568d4e324e",
+        "preservedBulkSha256": "824781c23a3a8ea60fe958700a7fd5b5f9151adb2fbe8c881c95d0b2a21c3e85",
+        "replacedBulkSha256": "b2e1b1c6966177adeb27b5ca608154c8bd3fb6a0c4585607a92e1851e52c411e",
+        "exact": true
+      },
+      {
+        "file": "duplicity-inc.20261002T000000Z.to.20261003T000000Z.manifest",
+        "original": 40887,
+        "rewrap": 41791,
+        "fresh": 41841,
+        "rawSha256": "00e5d20466767ad9fc095b8d8c461ed519d577d6f9fb4b2beed149d0db75b704",
+        "preservedBulkSha256": "45fb615b1abeb274117af293faf66f79ed9cc9d9aaf4c728dcd544517945519b",
+        "replacedBulkSha256": "cbbbc0837de06e3eff2a2bf4c29b5033218f0455f376a3a7fbe003a962d46bfc",
+        "exact": true
+      },
+      {
+        "file": "duplicity-inc.20261002T000000Z.to.20261003T000000Z.vol1.difftar.gz",
+        "original": 555766,
+        "rewrap": 556670,
+        "fresh": 556755,
+        "rawSha256": "7de29310a80436ee6f18a47a15890da8a58332f254a05abd61a89918fd6768cb",
+        "preservedBulkSha256": "2584614ea3a96e7dcf0ea9b492bad3cf1094d9ac0a14be405441d4f9bc5a67b5",
+        "replacedBulkSha256": "86b2ebbab26975e22300b49e9cd88746febdd0fb7cec14ce966b1fb667189dda",
+        "exact": true
+      },
+      {
+        "file": "duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest",
+        "original": 559,
+        "rewrap": 1463,
+        "fresh": 1515,
+        "rawSha256": "f4d1b0543ba68b5199fc0f8cb9003f740eef4b53c328613b1b5d3468799be544",
+        "preservedBulkSha256": "33f59a4ac0a2659365f5146b9300a9dd1528a8311d9b9e9fc4e55cc055acf40f",
+        "replacedBulkSha256": "581b491c5d2c24394e8ad909ca29bd9c356c56907f2f6e26b79c90fdf959c75b",
+        "exact": true
+      },
+      {
+        "file": "duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz",
+        "original": 9611,
+        "rewrap": 10515,
+        "fresh": 10565,
+        "rawSha256": "6f3f9d1b2ae5a45a0e3007f840a83dfa4eaa36096c9539955800d6bbaedea57c",
+        "preservedBulkSha256": "4bb01cd66b14b2a003909c3d0b7697a7405d508fb3dbe7e99b066d74b6df8bd5",
+        "replacedBulkSha256": "5f8ecb55867870f40b112aed17d7db38124509fc84d02d8d63a7abd448093d83",
+        "exact": true
+      },
+      {
+        "file": "duplicity-new-signatures.20261002T000000Z.to.20261003T000000Z.sigtar.gz",
+        "original": 939729,
+        "rewrap": 940633,
+        "fresh": 940734,
+        "rawSha256": "ef9ed1415d87aa9947af9c308a4a6ca8f8f76b3ff0a70bdecf61bce30ea0695a",
+        "preservedBulkSha256": "2184c0f318a1410c328addab7ee49dd5a6c3816570ea6f868d2bd56e50d1988a",
+        "replacedBulkSha256": "03f239cf428b51cf1b17b426261cf5bcafb632c2ef7898fe18a3b3afdb039767",
+        "exact": true
+      },
+      {
+        "file": "duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz",
+        "original": 12777,
+        "rewrap": 13681,
+        "fresh": 13731,
+        "rawSha256": "b4f8166a23aae9bb3d737be18fe003c49636f6fb6480ef40d00abe872fdf85b0",
+        "preservedBulkSha256": "36fd9c92aaab77803b696c7e9cecce0ae7d1dbec395d54fd7efa7817f6ff6fcf",
+        "replacedBulkSha256": "d5aa4036905fa3e30e1c15e8f3c1df12b2827e5ec70acbb32721be02c7e02870",
+        "exact": true
+      }
+    ]
+  },
+  "restores": [
+    {
+      "case": "fresh",
+      "date": 0,
+      "exit": 0,
+      "matched": 1,
+      "outcome": "Wrong-version",
+      "files": 86680,
+      "sha256": "5d67f9252c06b864d901c88a41e6333c124441c8249b85e43f6165785ee16bf3",
+      "accepted": 32,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 1,
+      "exit": 0,
+      "matched": 1,
+      "outcome": "Exact",
+      "files": 86680,
+      "sha256": "5d67f9252c06b864d901c88a41e6333c124441c8249b85e43f6165785ee16bf3",
+      "accepted": 32,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 2,
+      "exit": 0,
+      "matched": 2,
+      "outcome": "Exact",
+      "files": 86680,
+      "sha256": "d4cb3d3b9a96c8f6265a539a483c99417c28d39fdeea548904bcff923178fe31",
+      "accepted": 32,
+      "denied": 0,
+      "diagnostic": ""
+    },
+    {
+      "case": "fresh",
+      "date": 3,
+      "exit": 0,
+      "matched": 3,
+      "outcome": "Exact",
+      "files": 86680,
+      "sha256": "dd43296f92aeb7cffe9b7d1d0d85e47e2d6ca99f10f4f270fe405a5bce58d2a8",
+      "accepted": 32,
+      "denied": 0,
+      "diagnostic": ""
+    }
+  ]
+}

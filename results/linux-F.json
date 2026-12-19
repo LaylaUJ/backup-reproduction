@@ -1,0 +1,124 @@
+{
+  "name": "linux-F",
+  "os": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "duplicity": "duplicity 3.0.4 February 08, 2025",
+  "input_hashes": [
+    "8739d668cd8d0544dd08c6fc6dd68b7a445e0a7ac635e407ddf24267736a3e00",
+    "5d67f9252c06b864d901c88a41e6333c124441c8249b85e43f6165785ee16bf3",
+    "d4cb3d3b9a96c8f6265a539a483c99417c28d39fdeea548904bcff923178fe31",
+    "dd43296f92aeb7cffe9b7d1d0d85e47e2d6ca99f10f4f270fe405a5bce58d2a8"
+  ],
+  "packet": {
+    "node": "v24.24.0",
+    "openpgpJsCommit": "12bc9727adc966444b802ea7d482b640dc9ed825",
+    "rfc9980AppendixA2": [
+      1,
+      2
+    ],
+    "packetTuples": {
+      "fields": [
+        "PKESK version",
+        "recipient algorithm",
+        "SEIPD version"
+      ],
+      "rsa": [
+        3,
+        1,
+        1
+      ],
+      "hybridRewrap": [
+        3,
+        35,
+        1
+      ],
+      "freshHybrid": [
+        6,
+        35,
+        2
+      ]
+    },
+    "rows": [
+      {
+        "file": "duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest",
+        "original": 559,
+        "rewrap": 1463,
+        "fresh": 1515,
+        "rawSha256": "903aa233f9485e5c9b75e1a7f9860fb816bd7304452f0f4d1b8b01cb69ebb05f",
+        "preservedBulkSha256": "46430404413271b4ad4f4a02a58c72624d2b33b190d5b96f8d9168585037af9b",
+        "replacedBulkSha256": "293c03399396e33d2f0b540b64a6dc9f0e2649b0af29d1cd954a11038e5acd96",
+        "exact": true
+      },
+      {
+        "file": "duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz",
+        "original": 9629,
+        "rewrap": 10533,
+        "fresh": 10583,
+        "rawSha256": "4d3668a26dc0eddfd85e0a86106bddd513aad1390198fdd106195bfddfe05591",
+        "preservedBulkSha256": "f713836e223ee93666795fec8e85073e47c406fce19dcf3407d8b69be7067733",
+        "replacedBulkSha256": "5b4af03ef162575b9269b5405cfdf3ff86a51cdd5bb0f07df5d60c46fcb8829a",
+        "exact": true
+      },
+      {
+        "file": "duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz",
+        "original": 12792,
+        "rewrap": 13697,
+        "fresh": 13747,
+        "rawSha256": "046a6b0001ad379312d64b2861f06770c2c3a886fd1d350eb852241392f0f1ec",
+        "preservedBulkSha256": "96a5ee0ee993dc4d6095dfa56d8c32cbc1ddad3272d2433b9ddb11acb967f04f",
+        "replacedBulkSha256": "43d0a2d5054d1de43242344d6d4a83a84b7c2ed8457d5c16b5b2d1dbcad0491e",
+        "exact": true
+      }
+    ]
+  },
+  "restores": [
+    {
+      "case": "fresh",
+      "date": 0,
+      "exit": 30,
+      "matched": null,
+      "outcome": "Other",
+      "files": 0,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "accepted": 3,
+      "denied": 0,
+      "diagnostic": "fest to local cache.\nCopying duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz to local cache.\nWarning, found the following local orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following remote orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following orphaned backup file(s):\n[duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest, duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz]\nLast full backup date: none\n"
+    },
+    {
+      "case": "fresh",
+      "date": 1,
+      "exit": 30,
+      "matched": null,
+      "outcome": "Other",
+      "files": 0,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "accepted": 3,
+      "denied": 0,
+      "diagnostic": "fest to local cache.\nCopying duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz to local cache.\nWarning, found the following local orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following remote orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following orphaned backup file(s):\n[duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest, duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz]\nLast full backup date: none\n"
+    },
+    {
+      "case": "fresh",
+      "date": 2,
+      "exit": 30,
+      "matched": null,
+      "outcome": "Other",
+      "files": 0,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "accepted": 3,
+      "denied": 0,
+      "diagnostic": "fest to local cache.\nCopying duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz to local cache.\nWarning, found the following local orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following remote orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following orphaned backup file(s):\n[duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest, duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz]\nLast full backup date: none\n"
+    },
+    {
+      "case": "fresh",
+      "date": 3,
+      "exit": 30,
+      "matched": null,
+      "outcome": "Other",
+      "files": 0,
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "accepted": 3,
+      "denied": 0,
+      "diagnostic": "fest to local cache.\nCopying duplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz to local cache.\nWarning, found the following local orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following remote orphaned signature file(s):\nduplicity-new-signatures.20261003T000000Z.to.20261004T000000Z.sigtar.gz\nWarning, found the following orphaned backup file(s):\n[duplicity-inc.20261003T000000Z.to.20261004T000000Z.manifest, duplicity-inc.20261003T000000Z.to.20261004T000000Z.vol1.difftar.gz]\nLast full backup date: none\n"
+    }
+  ]
+}

@@ -56,3 +56,5 @@ The required dates are t1 and t3. For eligible policies P and Q the reported per
 ## Limits
 
 The 48 historical rebuild logs and original synthetic generator were absent. Real-workload policies were reconstructed from the manuscript. The synthetic table permits all 15 nonempty requirement sets to be evaluated arithmetically. Its original 20 restore checks cannot be established by that calculation. The new run does not repeat Dot's separate GnuPG 2.5.25 packet inspection. It checks packet headers in JavaScript. The supplied source build identifies itself as 6.3.1 at commit `12bc9727adc966444b802ea7d482b640dc9ed825`. Describing the measured code as the npm 6.3.3 release would be inaccurate.
+
+Run "node test_selector.cjs" after generating the report to check all 16 selector states, including an empty selection.
