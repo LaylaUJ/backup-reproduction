@@ -7,3 +7,4 @@ disposable*
 *.pem
 *.key
 *.tgz
+.ruff_cache/
